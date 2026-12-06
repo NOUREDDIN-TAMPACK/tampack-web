@@ -1,11 +1,11 @@
-import { useTranslation } from 'react-i18next';
+﻿import { useTranslation } from 'react-i18next';
 import { MessageCircle, MapPin, Mail, Clock } from 'lucide-react';
 
 export default function Contact() {
   const { t } = useTranslation();
 
   // Changer ce numéro par le vrai WhatsApp Business
-  const whatsappNumber = '212600000000'; // Format international sans +
+  const whatsappNumber = '212661109651'; // Format international sans +
   const whatsappLink = `https://wa.me/${whatsappNumber}`;
 
   const infos = [
